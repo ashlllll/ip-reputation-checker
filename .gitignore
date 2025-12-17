@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Generated files
+result.csv
+blocklist.txt
+
+# Secrets
+.env
+
