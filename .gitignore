@@ -12,3 +12,7 @@ blocklist.txt
 # Secrets
 .env
 
+# Allow example files
+!examples/
+!examples/*.csv
+!examples/*.txt

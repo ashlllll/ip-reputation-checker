@@ -1,0 +1,2 @@
+ip,abuse_score,vt_score,country,reports,final_risk,decision_reason
+185.220.101.1,100,12,DE,186,HIGH,High AbuseIPDB score (100) AND VirusTotal malicious detections (12)
